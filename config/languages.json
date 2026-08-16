@@ -1,0 +1,212 @@
+{
+  "en": {
+    "label": "English",
+    "locale": "en-US",
+    "direction": "ltr",
+    "date_format_example": "Oct 8, 2024",
+    "cover_copy": {
+      "greeting": "Hi {company} team,",
+      "paragraph1": "I'm excited to apply for the {role} role because the most meaningful design work I've done has lived at the intersection of complexity and care — exactly where health products need to be.",
+      "paragraph2": "At Meridian, I led a payments dashboard redesign from early research through launch. The work cut support tickets by 28% and gave four teams a shared language for making decisions. I'm drawn to {company}'s focus on making complex care feel more navigable, and I'd bring the same combination of systems thinking, close partnership, and measurable follow-through.",
+      "closing": "I'd welcome the chance to talk about what your team is building.",
+      "signoff": "Alex Rivera",
+      "date_label": "Letter date",
+      "format_note": "Month day, year · US English formatting"
+    },
+    "resume_copy": {
+      "profile": "Profile",
+      "experience": "Experience",
+      "selected_skills": "Selected skills",
+      "education": "Education",
+      "present": "Present",
+      "updated": "Last updated",
+      "export_title": "Your resume is ready to travel.",
+      "export_body": "The version is optimized, formatted, and waiting for your final read.",
+      "ats_score": "ATS score",
+      "keywords_matched": "Keywords matched",
+      "pages_reviewed": "Pages reviewed",
+      "review_again": "Review again",
+      "export_pdf": "Export as PDF"
+    }
+  },
+  "es": {
+    "label": "Spanish",
+    "locale": "es-ES",
+    "direction": "ltr",
+    "date_format_example": "8 oct 2024",
+    "cover_copy": {
+      "greeting": "Hola, equipo de {company}:",
+      "paragraph1": "Me entusiasma postularme al puesto de {role} porque el trabajo de diseño más significativo que he realizado se encuentra en la intersección entre la complejidad y el cuidado, justo donde los productos de salud más lo necesitan.",
+      "paragraph2": "En Meridian lideré el rediseño de un panel de pagos desde la investigación inicial hasta el lanzamiento. El proyecto redujo las consultas de soporte un 28 % y dio a cuatro equipos un lenguaje común para tomar decisiones. Me atrae el compromiso de {company} por hacer más comprensible la atención compleja, y aportaría la misma combinación de pensamiento sistémico, colaboración cercana y seguimiento medible.",
+      "closing": "Me encantaría conversar sobre lo que está construyendo su equipo.",
+      "signoff": "Alex Rivera",
+      "date_label": "Fecha de la carta",
+      "format_note": "Día, mes, año · Formato español"
+    },
+    "resume_copy": {
+      "profile": "Perfil",
+      "experience": "Experiencia",
+      "selected_skills": "Habilidades destacadas",
+      "education": "Educación",
+      "present": "Actualidad",
+      "updated": "Última actualización",
+      "export_title": "Tu currículum está listo para avanzar.",
+      "export_body": "La versión está optimizada, formateada y lista para tu revisión final.",
+      "ats_score": "Puntuación ATS",
+      "keywords_matched": "Palabras clave",
+      "pages_reviewed": "Páginas revisadas",
+      "review_again": "Revisar de nuevo",
+      "export_pdf": "Exportar como PDF"
+    }
+  },
+  "fr": {
+    "label": "French",
+    "locale": "fr-FR",
+    "direction": "ltr",
+    "date_format_example": "8 oct. 2024",
+    "cover_copy": {
+      "greeting": "Bonjour, l'équipe {company},",
+      "paragraph1": "Je suis enthousiaste à l'idée de rejoindre le poste de {role}, car les projets de design les plus significatifs que j'ai menés se situent à la croisée de la complexité et du soin — exactement là où les produits de santé en ont besoin.",
+      "paragraph2": "Chez Meridian, j'ai piloté la refonte d'un tableau de bord de paiements, de la recherche au lancement. Le projet a réduit les demandes au support de 28 % et donné à quatre équipes un langage commun pour décider. La volonté de {company} de rendre les parcours de soins complexes plus lisibles me parle, et j'apporterais la même combinaison de pensée systémique, de collaboration et de résultats mesurables.",
+      "closing": "Je serais heureux d'échanger avec vous sur les projets de votre équipe.",
+      "signoff": "Alex Rivera",
+      "date_label": "Date de la lettre",
+      "format_note": "Jour mois année · Format français"
+    },
+    "resume_copy": {
+      "profile": "Profil",
+      "experience": "Expérience",
+      "selected_skills": "Compétences clés",
+      "education": "Formation",
+      "present": "Aujourd'hui",
+      "updated": "Dernière mise à jour",
+      "export_title": "Votre CV est prêt à partir.",
+      "export_body": "La version est optimisée, mise en forme et prête pour votre dernière relecture.",
+      "ats_score": "Score ATS",
+      "keywords_matched": "Mots-clés trouvés",
+      "pages_reviewed": "Pages relues",
+      "review_again": "Relire",
+      "export_pdf": "Exporter en PDF"
+    }
+  },
+  "de": {
+    "label": "German",
+    "locale": "de-DE",
+    "direction": "ltr",
+    "date_format_example": "8. Okt. 2024",
+    "cover_copy": {
+      "greeting": "Liebes {company}-Team,",
+      "paragraph1": "Ich freue mich, mich für die Position als {role} zu bewerben, weil meine wirkungsvollste Designarbeit dort entstanden ist, wo Komplexität und Fürsorge zusammentreffen — genau dort, wo Gesundheitsprodukte überzeugen müssen.",
+      "paragraph2": "Bei Meridian leitete ich die Neugestaltung eines Zahlungs-Dashboards von der ersten Recherche bis zum Launch. Das Projekt senkte Supportanfragen um 28 % und gab vier Teams eine gemeinsame Sprache für Entscheidungen. Der Anspruch von {company}, komplexe Versorgung verständlicher zu machen, spricht mich an. Ich würde dieselbe Verbindung aus systemischem Denken, enger Zusammenarbeit und messbarer Umsetzung einbringen.",
+      "closing": "Gern würde ich mit Ihnen über die Arbeit Ihres Teams sprechen.",
+      "signoff": "Alex Rivera",
+      "date_label": "Datum des Anschreibens",
+      "format_note": "Tag. Monat Jahr · Deutsches Format"
+    },
+    "resume_copy": {
+      "profile": "Profil",
+      "experience": "Berufserfahrung",
+      "selected_skills": "Ausgewählte Fähigkeiten",
+      "education": "Ausbildung",
+      "present": "Heute",
+      "updated": "Zuletzt aktualisiert",
+      "export_title": "Dein Lebenslauf ist bereit.",
+      "export_body": "Die Version ist optimiert, formatiert und wartet auf deinen letzten Check.",
+      "ats_score": "ATS-Score",
+      "keywords_matched": "Gefundene Keywords",
+      "pages_reviewed": "Geprüfte Seiten",
+      "review_again": "Erneut prüfen",
+      "export_pdf": "Als PDF exportieren"
+    }
+  },
+  "zh": {
+    "label": "Mandarin",
+    "locale": "zh-CN",
+    "direction": "ltr",
+    "date_format_example": "2024年10月8日",
+    "cover_copy": {
+      "greeting": "尊敬的 {company} 团队：",
+      "paragraph1": "我很高兴申请贵公司的 {role} 职位。对我而言，最有意义的设计工作都发生在复杂性与关怀的交汇处，而这正是医疗产品需要关注的地方。",
+      "paragraph2": "在 Meridian，我从早期研究到上线主导了支付仪表盘重设计。该项目使支持工单减少 28%，并帮助四个团队建立了共同的决策语言。我非常认同 {company} 让复杂医疗服务变得更易理解的方向，也希望带来系统性思维、紧密协作和可衡量的执行力。",
+      "closing": "期待有机会与您进一步交流团队正在建设的产品。",
+      "signoff": "Alex Rivera",
+      "date_label": "信件日期",
+      "format_note": "年/月/日 · 中文格式"
+    },
+    "resume_copy": {
+      "profile": "个人简介",
+      "experience": "工作经历",
+      "selected_skills": "核心技能",
+      "education": "教育经历",
+      "present": "至今",
+      "updated": "最后更新",
+      "export_title": "你的简历已准备就绪。",
+      "export_body": "版本已经优化并完成排版，等待你的最后检查。",
+      "ats_score": "ATS 评分",
+      "keywords_matched": "匹配关键词",
+      "pages_reviewed": "已检查页数",
+      "review_again": "再次查看",
+      "export_pdf": "导出 PDF"
+    }
+  },
+  "ar": {
+    "label": "Arabic",
+    "locale": "ar-SA",
+    "direction": "rtl",
+    "date_format_example": "٨ أكتوبر ٢٠٢٤",
+    "cover_copy": {
+      "greeting": "فريق {company} المحترم،",
+      "paragraph1": "يسعدني التقدم إلى وظيفة {role}، لأن أهم أعمال التصميم التي أنجزتها كانت عند تقاطع التعقيد والرعاية، وهو المكان الذي تحتاج فيه المنتجات الصحية إلى أكبر قدر من الوضوح.",
+      "paragraph2": "في Meridian قدت إعادة تصميم لوحة المدفوعات من البحث الأولي حتى الإطلاق. خفّض العمل طلبات الدعم بنسبة 28٪ ومنح أربعة فرق لغة مشتركة لاتخاذ القرارات. يجذبني تركيز {company} على جعل الرعاية المعقدة أكثر سهولة، وسأقدم المزيج نفسه من التفكير المنظومي والشراكة الوثيقة والنتائج القابلة للقياس.",
+      "closing": "يسعدني أن أتحدث معكم عن المنتجات التي يعمل فريقكم على بنائها.",
+      "signoff": "Alex Rivera",
+      "date_label": "تاريخ الرسالة",
+      "format_note": "اليوم الشهر السنة · تنسيق عربي"
+    },
+    "resume_copy": {
+      "profile": "الملف الشخصي",
+      "experience": "الخبرة",
+      "selected_skills": "المهارات المختارة",
+      "education": "التعليم",
+      "present": "حتى الآن",
+      "updated": "آخر تحديث",
+      "export_title": "سيرتك الذاتية جاهزة للانطلاق.",
+      "export_body": "تم تحسين وتنسيق النسخة وهي جاهزة لمراجعتك الأخيرة.",
+      "ats_score": "نتيجة ATS",
+      "keywords_matched": "الكلمات المفتاحية المطابقة",
+      "pages_reviewed": "الصفحات التي تمت مراجعتها",
+      "review_again": "مراجعة مرة أخرى",
+      "export_pdf": "تصدير بصيغة PDF"
+    }
+  },
+  "sw": {
+    "label": "Swahili",
+    "locale": "sw-KE",
+    "direction": "ltr",
+    "date_format_example": "8 Okt 2024",
+    "cover_copy": {
+      "greeting": "Habari timu ya {company},",
+      "paragraph1": "Ninafurahia kutuma ombi la nafasi ya {role} kwa sababu kazi yangu yenye maana zaidi ya usanifu imekuwa kwenye makutano ya ugumu na kujali — hasa mahali ambapo bidhaa za afya zinahitaji hilo.",
+      "paragraph2": "Huko Meridian niliongoza usanifu upya wa dashibodi ya malipo kutoka utafiti wa awali hadi uzinduzi. Kazi hiyo ilipunguza tiketi za usaidizi kwa 28% na kuzipa timu nne lugha ya pamoja ya kufanya maamuzi. Ninavutiwa na mkazo wa {company} wa kufanya huduma changamano za afya zieleweke zaidi, na nitaleta fikra za mifumo, ushirikiano wa karibu na ufuatiliaji unaopimika.",
+      "closing": "Ningefurahia kupata nafasi ya kuzungumza kuhusu kile timu yenu inajenga.",
+      "signoff": "Alex Rivera",
+      "date_label": "Tarehe ya barua",
+      "format_note": "Siku mwezi mwaka · Muundo wa Kiswahili"
+    },
+    "resume_copy": {
+      "profile": "Wasifu",
+      "experience": "Uzoefu",
+      "selected_skills": "Ujuzi uliochaguliwa",
+      "education": "Elimu",
+      "present": "Sasa",
+      "updated": "Imesasishwa mwisho",
+      "export_title": "Wasifu wako uko tayari kutumwa.",
+      "export_body": "Toleo limeboreshwa, limepangwa na linasubiri ukaguzi wako wa mwisho.",
+      "ats_score": "Alama ya ATS",
+      "keywords_matched": "Maneno muhimu yaliyolingana",
+      "pages_reviewed": "Kurasa zilizokaguliwa",
+      "review_again": "Kagua tena",
+      "export_pdf": "Hamisha kama PDF"
+    }
+  }
+}

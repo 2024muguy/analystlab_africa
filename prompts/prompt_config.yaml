@@ -1,0 +1,134 @@
+# CV Architect Pro - Prompt Configuration
+# Central configuration for all prompt engineering settings
+
+version: "1.0.0"
+last_updated: "2026-08-12"
+
+# Global prompt settings
+global:
+  temperature: 0.7
+  max_tokens: 4000
+  top_p: 0.95
+  top_k: 40
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+
+# Domain agent prompt configurations
+domain_agents:
+  medical:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 3
+    
+  legal:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 3
+    
+  engineering:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 3
+    
+  business:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 3
+    
+  pr:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 2
+    
+  academic:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 2
+    
+  general:
+    temperature: 0.6
+    max_tokens: 4000
+    few_shot_count: 1
+
+# Orchestrator settings
+orchestrator:
+  temperature: 0.3
+  max_tokens: 1000
+  detection_threshold: 0.15
+
+# ATS scorer settings
+ats_scorer:
+  temperature: 0.2
+  max_tokens: 2000
+  confidence_threshold: 0.7
+
+# Prompt templates
+templates:
+  resume_optimization:
+    system_prompt: "system_prompts.json"
+    user_template: |
+      OPTIMIZE THIS RESUME:
+      
+      ORIGINAL RESUME:
+      {resume_text}
+      
+      TARGET JOB DESCRIPTION:
+      {job_description}
+      
+      TAILOR THE RESUME TO THIS SPECIFIC ROLE.
+  
+  cover_letter:
+    system_prompt: "system_prompts.json"
+    user_template: |
+      Generate a {tone} cover letter for the following job application.
+      
+      JOB DESCRIPTION:
+      {job_description}
+      
+      CANDIDATE RESUME:
+      {resume_text}
+      
+      TONE: {tone}
+      
+      INSTRUCTIONS:
+      1. Address the hiring manager appropriately
+      2. Express genuine enthusiasm for the role and company
+      3. Highlight 2-3 specific achievements that match job requirements
+      4. Connect candidate's experience to the company's needs
+      5. Close with a professional call to action
+      6. Keep the letter to one page (300-400 words)
+  
+  skills_gap:
+    system_prompt: "system_prompts.json"
+    user_template: |
+      Analyze the skills gap between this candidate and the job requirements.
+      
+      JOB DESCRIPTION:
+      {job_description}
+      
+      CANDIDATE RESUME:
+      {resume_text}
+      
+      PROVIDE:
+      1. Skills the candidate HAS that match the job (✅ Match)
+      2. Skills or experience the candidate is MISSING (❌ Gap)
+      3. Transferable skills that could apply (🔄 Transferable)
+      4. Estimated match percentage
+      5. Actionable recommendations to bridge gaps
+      6. Timeline estimate to become competitive
+
+# Quality thresholds
+quality:
+  min_confidence: 0.7
+  max_retries: 3
+  retry_backoff: 1.5
+  require_citations: true
+  max_hallucination_rate: 0.05
+
+# Output formatting
+output:
+  include_confidence_scores: true
+  include_sources: true
+  use_emoji_indicators: true
+  max_bullet_points: 15
+  max_section_length: 500

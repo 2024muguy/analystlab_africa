@@ -1,0 +1,174 @@
+domains:
+  medical:
+    name: "Medical & Healthcare"
+    emoji: "🏥"
+    agent_class: "MedicalResumeAgent"
+    keywords:
+      - patient
+      - clinical
+      - diagnosis
+      - treatment
+      - healthcare
+      - medical
+      - surgical
+      - HIPAA
+      - EMR
+      - EHR
+    certifications:
+      - BLS
+      - ACLS
+      - PALS
+      - NCLEX
+      - USMLE
+      - Board Certified
+    action_verbs:
+      - Diagnosed
+      - Treated
+      - Managed
+      - Administered
+      - Monitored
+
+  legal:
+    name: "Legal"
+    emoji: "⚖️"
+    agent_class: "LegalResumeAgent"
+    keywords:
+      - attorney
+      - litigation
+      - contract
+      - compliance
+      - counsel
+      - law
+      - legal
+      - court
+      - bar admission
+    certifications:
+      - Bar Admission
+      - JD
+      - LLM
+      - Esq
+    action_verbs:
+      - Litigated
+      - Negotiated
+      - Drafted
+      - Advised
+      - Represented
+
+  engineering:
+    name: "Engineering & Technology"
+    emoji: "⚙️"
+    agent_class: "EngineeringResumeAgent"
+    keywords:
+      - software
+      - engineer
+      - developer
+      - python
+      - java
+      - AWS
+      - cloud
+      - API
+      - agile
+      - scrum
+    certifications:
+      - AWS Certified
+      - Azure Certified
+      - Scrum Master
+      - CompTIA
+    action_verbs:
+      - Developed
+      - Architected
+      - Optimized
+      - Deployed
+      - Engineered
+
+  business:
+    name: "Business & Finance"
+    emoji: "💼"
+    agent_class: "BusinessResumeAgent"
+    keywords:
+      - revenue
+      - budget
+      - strategy
+      - management
+      - sales
+      - marketing
+      - finance
+      - ROI
+      - P&L
+    certifications:
+      - MBA
+      - CFA
+      - CPA
+      - PMP
+    action_verbs:
+      - Drove
+      - Grew
+      - Optimized
+      - Managed
+      - Negotiated
+
+  pr:
+    name: "Public Relations & Media"
+    emoji: "📢"
+    agent_class: "PublicRelationsAgent"
+    keywords:
+      - media
+      - communications
+      - PR
+      - press
+      - brand
+      - content
+      - campaign
+      - journalism
+    certifications:
+      - APR
+      - Google Analytics
+      - HubSpot
+    action_verbs:
+      - Pitched
+      - Secured
+      - Managed
+      - Launched
+      - Generated
+
+  academic:
+    name: "Academic & Research"
+    emoji: "🎓"
+    agent_class: "AcademicResumeAgent"
+    keywords:
+      - research
+      - professor
+      - PhD
+      - publication
+      - grant
+      - teaching
+      - university
+      - faculty
+    certifications:
+      - PhD
+      - EdD
+      - Postdoctoral
+    action_verbs:
+      - Researched
+      - Published
+      - Taught
+      - Mentored
+      - Investigated
+
+  general:
+    name: "General"
+    emoji: "🌐"
+    agent_class: "GeneralResumeAgent"
+    keywords:
+      - leadership
+      - management
+      - communication
+      - problem-solving
+      - teamwork
+    certifications: []
+    action_verbs:
+      - Managed
+      - Led
+      - Developed
+      - Implemented
+      - Improved

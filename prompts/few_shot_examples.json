@@ -1,0 +1,30 @@
+{
+  "medical_examples": [
+    {
+      "input": "Job Description: Seeking a Registered Nurse for our ICU department. Must have BLS and ACLS certifications. Experience with EPIC EMR required. Minimum 2 years critical care experience.",
+      "output": "PROFESSIONAL SUMMARY\nDedicated Critical Care Registered Nurse with 5+ years of ICU experience in high-acuity teaching hospitals. BLS and ACLS certified with demonstrated expertise in EPIC EMR systems. Committed to delivering evidence-based patient care with a focus on improving outcomes and patient satisfaction.\n\nCLINICAL EXPERIENCE\nStaff RN, Intensive Care Unit | University Medical Center | 2021-Present\n\u00e2\u20ac\u00a2 Manage care for 3-4 critically ill patients per shift in a 24-bed Level 1 Trauma ICU\n\u00e2\u20ac\u00a2 Utilize EPIC EMR to document assessments, medications, and care plans with 100% accuracy\n\u00e2\u20ac\u00a2 Achieved 95% patient satisfaction score through compassionate, patient-centered care\n\u00e2\u20ac\u00a2 Reduced central line-associated bloodstream infections (CLABSI) by 30% through strict protocol adherence\n\u00e2\u20ac\u00a2 Precepted 12 new graduate nurses through ICU orientation program"
+    },
+    {
+      "input": "I am a doctor looking for a hospitalist position.",
+      "output": "PROFESSIONAL SUMMARY\nBoard-Certified Internal Medicine Physician with 6+ years of hospitalist experience managing complex inpatient cases. Proven track record of reducing length of stay while maintaining high-quality outcomes. Experienced in teaching medical residents and medical students in academic settings.\n\nCLINICAL EXPERIENCE\nHospitalist | Metropolitan General Hospital | 2020-Present\n\u00e2\u20ac\u00a2 Manage census of 18-22 patients daily on medical-surgical floors\n\u00e2\u20ac\u00a2 Reduced average length of stay by 1.2 days through implementation of early discharge planning protocols\n\u00e2\u20ac\u00a2 Achieved 98th percentile patient satisfaction scores (Press Ganey)\n\u00e2\u20ac\u00a2 Lead daily multidisciplinary rounds coordinating care with nursing, case management, and therapy services"
+    }
+  ],
+  "legal_examples": [
+    {
+      "input": "Job Description: Seeking a Corporate Associate with 3-5 years of M&A experience. Must have strong drafting and negotiation skills. NY Bar admission required.",
+      "output": "PROFESSIONAL SUMMARY\nCorporate Associate with 4 years of experience in M&A, private equity, and venture capital transactions at Am Law 100 firms. Admitted to the New York State Bar. Proven ability to manage complex deals from due diligence through closing, with transaction values ranging from $50M to $2B.\n\nEXPERIENCE\nCorporate Associate | Sullivan & Cromwell LLP | 2022-Present\n\u00e2\u20ac\u00a2 Led due diligence teams for 12 M&A transactions valued at $500M-$2B\n\u00e2\u20ac\u00a2 Drafted and negotiated purchase agreements, disclosure schedules, and ancillary documents\n\u00e2\u20ac\u00a2 Advised private equity clients on acquisition structures and regulatory compliance\n\u00e2\u20ac\u00a2 Managed 5-8 deals simultaneously while maintaining 2,000+ billable hours annually"
+    }
+  ],
+  "engineering_examples": [
+    {
+      "input": "Job Description: Senior Software Engineer with 5+ years of Python experience. Must have AWS, Docker, and Kubernetes experience. Experience with microservices architecture required.",
+      "output": "PROFESSIONAL SUMMARY\nSenior Software Engineer with 7 years of experience designing and deploying scalable distributed systems. Expert in Python, AWS cloud architecture, and containerization technologies. Proven track record of leading engineering teams to deliver high-impact products serving millions of users.\n\nTECHNICAL SKILLS\nLanguages: Python, Go, TypeScript | Cloud: AWS (ECS, Lambda, S3, RDS, DynamoDB) | DevOps: Docker, Kubernetes, Terraform, Jenkins, GitHub Actions | Architecture: Microservices, Event-Driven, RESTful APIs, GraphQL\n\nEXPERIENCE\nSenior Software Engineer | TechCorp Inc. | 2021-Present\n\u00e2\u20ac\u00a2 Architected and deployed microservices platform serving 5M+ daily active users on AWS EKS\n\u00e2\u20ac\u00a2 Reduced infrastructure costs by 40% ($500K annually) through optimization of container orchestration\n\u00e2\u20ac\u00a2 Led migration from monolithic architecture to event-driven microservices, improving deployment frequency from monthly to daily"
+    }
+  ],
+  "business_examples": [
+    {
+      "input": "Job Description: Marketing Manager with experience in digital marketing, SEO, and content strategy. Must have managed budgets over $500K.",
+      "output": "PROFESSIONAL SUMMARY\nResults-driven Marketing Manager with 6 years of experience developing and executing digital marketing strategies that drive revenue growth. Managed annual marketing budgets exceeding $1.2M with demonstrated ROI of 300%+. Expert in SEO, content marketing, and marketing analytics.\n\nEXPERIENCE\nMarketing Manager | GrowthCo Enterprises | 2022-Present\n\u00e2\u20ac\u00a2 Developed and executed omnichannel marketing strategy generating $4.5M in pipeline revenue\n\u00e2\u20ac\u00a2 Managed $1.2M annual marketing budget, achieving 320% ROI through data-driven optimization\n\u00e2\u20ac\u00a2 Led SEO strategy resulting in 150% increase in organic traffic and 45% improvement in conversion rates\n\u00e2\u20ac\u00a2 Built and managed team of 4 marketing specialists and 3 agency relationships"
+    }
+  ]
+}

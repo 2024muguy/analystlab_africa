@@ -1,0 +1,81 @@
+app:
+  name: "CV Architect Pro"
+  version: "1.0.0"
+  environment: "development"
+  debug: true
+
+llm:
+  provider: "gemini"
+  model: "gemini-1.5-pro"
+  fallback_model: "gemini-1.5-flash"
+  temperature: 0.7
+  max_tokens: 4000
+  top_p: 0.95
+  top_k: 40
+  stream_responses: true
+
+database:
+  provider: "neon"
+  url: "${NEON_DATABASE_URL}"
+  pool_size: 5
+  max_overflow: 10
+  echo: false
+
+supported_languages:
+  - code: "en"
+    name: "English"
+    rtl: false
+  - code: "fr"
+    name: "French"
+    rtl: false
+  - code: "es"
+    name: "Spanish"
+    rtl: false
+  - code: "de"
+    name: "German"
+    rtl: false
+  - code: "ar"
+    name: "Arabic"
+    rtl: true
+  - code: "zh"
+    name: "Chinese"
+    rtl: false
+  - code: "sw"
+    name: "Swahili"
+    rtl: false
+
+export_formats:
+  - txt
+  - md
+  - html
+  - json
+  - pdf
+  - docx
+  - tex
+
+templates:
+  - id: "basic"
+    name: "Basic Professional"
+    ats_score_impact: 95
+  - id: "optimal"
+    name: "Optimal Modern"
+    ats_score_impact: 80
+  - id: "premium"
+    name: "Premium Executive"
+    ats_score_impact: 65
+  - id: "academic"
+    name: "Academic & Research"
+    ats_score_impact: 70
+  - id: "creative"
+    name: "Creative Portfolio"
+    ats_score_impact: 50
+
+rate_limits:
+  requests_per_minute: 15
+  max_resume_size_mb: 10
+  max_job_description_chars: 10000
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/cv_architect.log"
